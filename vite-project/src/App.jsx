@@ -7,18 +7,17 @@ import Insta from "./section/Insta";
 import Productsgrid from "./section/Productsgrid";
 import Review from "./section/Review";
 import Services from "./section/Services";
-import Type from "./section/Type";
+import Types from "./section/Types";
 
 
 
 function App() {
   return (
     <>
-    
     <Header />
     <Hero />
     <Category />
-    <Type />
+    <Types />
     <Services />
     <Productsgrid />
     <Banner />

@@ -1,1 +1,10 @@
 @import "tailwindcss";
+
+#icons{
+  display:none;
+}
+#product{
+  #icons{
+    display:flex !important;
+  }
+}
