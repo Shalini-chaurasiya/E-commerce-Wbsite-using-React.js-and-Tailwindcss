@@ -24,9 +24,9 @@ export const products = [
 ];
 
 export const reviewdata = [
-  { img: test1, name: "Albert Twinson", post: "Store Owner", para: "Lorem ipsum..." },
-  { img: test2, name: "Alex Grind", post: "Electrician", para: "Lorem ipsum..." },
-  { img: test3, name: "Drew Anderson", post: "Android Developer", para: "Lorem ipsum..." },
-  { img: test4, name: "Alex Brown", post: "Web Developer", para: "Lorem ipsum..." },
-  { img: test5, name: "James Bond", post: "Army Officer", para: "Lorem ipsum..." },
+  { img: test1, name: "Albert Twinson", post: "Store Owner", para: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua." },
+  { img: test2, name: "Alex Grind", post: "Electrician", para: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. " },
+  { img: test3, name: "Drew Anderson", post: "Android Developer", para: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua." },
+  { img: test4, name: "Alex Brown", post: "Web Developer", para: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. "},
+  { img: test5, name: "James Bond", post: "Army Officer", para: "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad." },
 ];
